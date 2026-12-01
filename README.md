@@ -1,2 +1,2 @@
 # Proyecto-Graficas-por-Computadora-y-RV
-uwu
+El admin estuvo aqui
