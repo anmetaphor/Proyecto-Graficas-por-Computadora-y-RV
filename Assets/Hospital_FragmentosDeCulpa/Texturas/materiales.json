@@ -1,0 +1,928 @@
+{
+ "materiales": [
+  {
+   "nombre": "Acero_oxidado",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Acero_oxidado_BaseColor.jpg",
+   "texNormal": "Acero_oxidado_Normal.png",
+   "texMetalSuave": "Acero_oxidado_MetalSuave.png",
+   "texAO": "Acero_oxidado_AO.png"
+  },
+  {
+   "nombre": "Azul_hospital",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Azul_hospital_BaseColor.jpg",
+   "texNormal": "Azul_hospital_Normal.png",
+   "texMetalSuave": "Azul_hospital_MetalSuave.png",
+   "texAO": "Azul_hospital_AO.png"
+  },
+  {
+   "nombre": "Azulejo_hospital",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Azulejo_hospital_BaseColor.jpg",
+   "texNormal": "Azulejo_hospital_Normal.png",
+   "texMetalSuave": "Azulejo_hospital_MetalSuave.png",
+   "texAO": "Azulejo_hospital_AO.png"
+  },
+  {
+   "nombre": "Baldosa_gris",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Baldosa_gris_BaseColor.jpg",
+   "texNormal": "Baldosa_gris_Normal.png",
+   "texMetalSuave": "Baldosa_gris_MetalSuave.png",
+   "texAO": "Baldosa_gris_AO.png"
+  },
+  {
+   "nombre": "Carton",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Carton_BaseColor.jpg",
+   "texNormal": "Carton_Normal.png",
+   "texMetalSuave": "Carton_MetalSuave.png",
+   "texAO": "Carton_AO.png"
+  },
+  {
+   "nombre": "Concreto_envejecido",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Concreto_envejecido_BaseColor.jpg",
+   "texNormal": "Concreto_envejecido_Normal.png",
+   "texMetalSuave": "Concreto_envejecido_MetalSuave.png",
+   "texAO": "Concreto_envejecido_AO.png"
+  },
+  {
+   "nombre": "Corteza_oscura",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Corteza_oscura_BaseColor.jpg",
+   "texNormal": "Corteza_oscura_Normal.png",
+   "texMetalSuave": "Corteza_oscura_MetalSuave.png",
+   "texAO": "Corteza_oscura_AO.png"
+  },
+  {
+   "nombre": "Emergencia",
+   "color": [
+    0.55,
+    0.11,
+    0.07,
+    1
+   ],
+   "rugosidad": 0.5,
+   "metalico": 0.0,
+   "emision": [
+    1.4,
+    0.18,
+    0.1
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Esmalte_amarillento",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Esmalte_amarillento_BaseColor.jpg",
+   "texNormal": "Esmalte_amarillento_Normal.png",
+   "texMetalSuave": "Esmalte_amarillento_MetalSuave.png",
+   "texAO": "Esmalte_amarillento_AO.png"
+  },
+  {
+   "nombre": "Espejo_roto",
+   "color": [
+    0.78,
+    0.8,
+    0.82,
+    1
+   ],
+   "rugosidad": 0.06,
+   "metalico": 1.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Fluorescente_apagado",
+   "color": [
+    0.2925,
+    0.279,
+    0.2418,
+    1
+   ],
+   "rugosidad": 0.9,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Fluorescente_frio",
+   "color": [
+    0.4355,
+    0.527,
+    0.558,
+    1
+   ],
+   "rugosidad": 0.55,
+   "metalico": 0.0,
+   "emision": [
+    0.9,
+    1.05,
+    1.25
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Laton_viejo",
+   "color": [
+    0.42,
+    0.3,
+    0.11,
+    1
+   ],
+   "rugosidad": 0.42,
+   "metalico": 1.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Luz_amarilla",
+   "color": [
+    0.93,
+    0.65,
+    0.3,
+    1
+   ],
+   "rugosidad": 0.45,
+   "metalico": 0.0,
+   "emision": [
+    1.6,
+    1.15,
+    0.6
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Madera_vieja",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Madera_vieja_BaseColor.jpg",
+   "texNormal": "Madera_vieja_Normal.png",
+   "texMetalSuave": "Madera_vieja_MetalSuave.png",
+   "texAO": "Madera_vieja_AO.png"
+  },
+  {
+   "nombre": "Marcas_garras",
+   "color": [
+    0.025,
+    0.02,
+    0.018,
+    1
+   ],
+   "rugosidad": 0.95,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Metal_oscuro",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Metal_oscuro_BaseColor.jpg",
+   "texNormal": "Metal_oscuro_Normal.png",
+   "texMetalSuave": "Metal_oscuro_MetalSuave.png",
+   "texAO": "Metal_oscuro_AO.png"
+  },
+  {
+   "nombre": "Negro",
+   "color": [
+    0.0358,
+    0.0384,
+    0.0378,
+    1
+   ],
+   "rugosidad": 0.9,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Oxido",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Oxido_BaseColor.jpg",
+   "texNormal": "Oxido_Normal.png",
+   "texMetalSuave": "Oxido_MetalSuave.png",
+   "texAO": "Oxido_AO.png"
+  },
+  {
+   "nombre": "Papel_viejo",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Papel_viejo_BaseColor.jpg",
+   "texNormal": "Papel_viejo_Normal.png",
+   "texMetalSuave": "Papel_viejo_MetalSuave.png",
+   "texAO": "Papel_viejo_AO.png"
+  },
+  {
+   "nombre": "Plastico_suero",
+   "color": [
+    0.62,
+    0.66,
+    0.6,
+    1
+   ],
+   "rugosidad": 0.25,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": true,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_ALMACÉN",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_ALMACÉN.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_ARCHIVOS",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_ARCHIVOS.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_BAÑOS",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_BAÑOS.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_CONSULTA",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_CONSULTA.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_DIRECCIÓN",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_DIRECCIÓN.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_ESCALERA_A",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_ESCALERA_A.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_ESCALERA_B",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_ESCALERA_B.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_HAB._201",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_HAB._201.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_HAB._202",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_HAB._202.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_HAB._203",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_HAB._203.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_HAB._204",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_HAB._204.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_RECEPCIÓN",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_RECEPCIÓN.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_SALA_AUXILIAR",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_SALA_AUXILIAR.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_SALA_DE_TERAPIA",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_SALA_DE_TERAPIA.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_SALA_MÉDICA",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_SALA_MÉDICA.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_SALIDA",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0.35,
+    0.9,
+    0.45
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_SALIDA.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Rotulo_VESTIBULO",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.8,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Rotulo_VESTIBULO.png",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Sangre_seca",
+   "color": [
+    0.085,
+    0.004,
+    0.005,
+    1
+   ],
+   "rugosidad": 0.32,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  },
+  {
+   "nombre": "Techo_concreto",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Techo_concreto_BaseColor.jpg",
+   "texNormal": "Techo_concreto_Normal.png",
+   "texMetalSuave": "Techo_concreto_MetalSuave.png",
+   "texAO": "Techo_concreto_AO.png"
+  },
+  {
+   "nombre": "Tela_hospitalaria",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Tela_hospitalaria_BaseColor.jpg",
+   "texNormal": "Tela_hospitalaria_Normal.png",
+   "texMetalSuave": "Tela_hospitalaria_MetalSuave.png",
+   "texAO": "Tela_hospitalaria_AO.png"
+  },
+  {
+   "nombre": "Tierra_seca",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "Tierra_seca_BaseColor.jpg",
+   "texNormal": "Tierra_seca_Normal.png",
+   "texMetalSuave": "Tierra_seca_MetalSuave.png",
+   "texAO": "Tierra_seca_AO.png"
+  },
+  {
+   "nombre": "Vidrio_sucio",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "rugosidad": 0.6,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": true,
+   "texBase": "Vidrio_sucio_BaseColor.jpg",
+   "texNormal": "Vidrio_sucio_Normal.png",
+   "texMetalSuave": "Vidrio_sucio_MetalSuave.png",
+   "texAO": "Vidrio_sucio_AO.png"
+  },
+  {
+   "nombre": "Vinil_negro",
+   "color": [
+    0.03,
+    0.03,
+    0.032,
+    1
+   ],
+   "rugosidad": 0.55,
+   "metalico": 0.0,
+   "emision": [
+    0,
+    0,
+    0
+   ],
+   "transparente": false,
+   "texBase": "",
+   "texNormal": "",
+   "texMetalSuave": "",
+   "texAO": ""
+  }
+ ]
+}

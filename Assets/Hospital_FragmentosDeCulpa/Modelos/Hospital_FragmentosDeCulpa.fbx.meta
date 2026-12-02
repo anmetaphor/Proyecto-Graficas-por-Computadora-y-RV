@@ -1,0 +1,336 @@
+fileFormatVersion: 2
+guid: bea406311d381e841bc6517892ae13fd
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Acero_oxidado
+    second: {fileID: 2100000, guid: 3d21916913380dc449b7b3abf7bd0cbc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Azul_hospital
+    second: {fileID: 2100000, guid: e758c0404af8fc047ac098c53ba4cf94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Azulejo_hospital
+    second: {fileID: 2100000, guid: 6557d2d37f5829545953e0399011661e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Baldosa_gris
+    second: {fileID: 2100000, guid: 8dfc5c9960e6f9e45acdbcfdd2005f20, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Carton
+    second: {fileID: 2100000, guid: b675cd9954b639342afef5a21ef9d02d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Concreto_envejecido
+    second: {fileID: 2100000, guid: 97384c918bd44314b86aa006cc81a21d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Corteza_oscura
+    second: {fileID: 2100000, guid: b16901666801b7d40849bbcc957a6c23, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Emergencia
+    second: {fileID: 2100000, guid: 6f1df545b1f1d934fbd2af2c6f298785, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Esmalte_amarillento
+    second: {fileID: 2100000, guid: b580d25b01492b24eb2740ccf616fced, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Espejo_roto
+    second: {fileID: 2100000, guid: ed6a7fd29cab98340a9e81e01efc7e44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fluorescente_apagado
+    second: {fileID: 2100000, guid: 297cd21ee1acf9f41afa5fe3e3c5a639, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fluorescente_frio
+    second: {fileID: 2100000, guid: 936eb215bf9af2d4f962d0cace3808da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Laton_viejo
+    second: {fileID: 2100000, guid: aa8e49c3970f89141a719a0f948c62fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Luz_amarilla
+    second: {fileID: 2100000, guid: 9bc4872732ebf3a4ab873a246abefb37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Madera_vieja
+    second: {fileID: 2100000, guid: a454d464472043041a0ab8004464a582, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Marcas_garras
+    second: {fileID: 2100000, guid: 9acaee0da87a6b7439855f953d58eefe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal_oscuro
+    second: {fileID: 2100000, guid: 566bb261aaa05674e8fc7f278eb961cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Negro
+    second: {fileID: 2100000, guid: 09692c66c4ff9b2479cffa7a5ee802e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Oxido
+    second: {fileID: 2100000, guid: 9e57555c133c7f34d84742eafd98063d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Papel_viejo
+    second: {fileID: 2100000, guid: 29d0a8247749f4140acb232405ba47a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastico_suero
+    second: {fileID: 2100000, guid: 81e29a5868f5b364c803bf218ab2b64f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rotulo_ALMAC\xC9N"
+    second: {fileID: 2100000, guid: 43390f05d5bd34748a3b542a8c981333, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_ARCHIVOS
+    second: {fileID: 2100000, guid: cbd1b88621ef54f4594ac83a69fac0a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rotulo_BA\xD1OS"
+    second: {fileID: 2100000, guid: 4e699e8acd485c34cb9985d1086d37fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_CONSULTA
+    second: {fileID: 2100000, guid: 8faa2ac4a1a5faf438353c0799e12807, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rotulo_DIRECCI\xD3N"
+    second: {fileID: 2100000, guid: cd9ae681f8afd574ca62de0b024dee6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_ESCALERA_A
+    second: {fileID: 2100000, guid: 848e7a6a685dd9c45a05ccbcc725a1b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_ESCALERA_B
+    second: {fileID: 2100000, guid: e35a3524ed525cd4585ee0fb7cb453b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_HAB._201
+    second: {fileID: 2100000, guid: cf48e459a7d2c4742abbec71ec2273cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_HAB._202
+    second: {fileID: 2100000, guid: f223e251f94c4e5439e794029eb6deef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_HAB._203
+    second: {fileID: 2100000, guid: a547e3ba4959769489cb25801edbd346, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_HAB._204
+    second: {fileID: 2100000, guid: 11fa7f481f2d9e847a6bba0afda3b9dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rotulo_RECEPCI\xD3N"
+    second: {fileID: 2100000, guid: f9da20aeda9454846bb36590bdc73f3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_SALA_AUXILIAR
+    second: {fileID: 2100000, guid: ce101ad0b2ff3bd478f94896db4babc8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_SALA_DE_TERAPIA
+    second: {fileID: 2100000, guid: 63873d4ab6d4d164daa3a3567b97ff7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rotulo_SALA_M\xC9DICA"
+    second: {fileID: 2100000, guid: 79c76b971bdb0404f94bcdca5b3c2a5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_SALIDA
+    second: {fileID: 2100000, guid: 77db68040745e9347a3512acfaf9e5a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotulo_VESTIBULO
+    second: {fileID: 2100000, guid: 0e999ffebb87f7449bfcd6d7f789c739, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sangre_seca
+    second: {fileID: 2100000, guid: 1b94c8b005e7bf5428d5ff4fa209c4ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Techo_concreto
+    second: {fileID: 2100000, guid: 4cbd09d31ad1c51419019399107e21fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tela_hospitalaria
+    second: {fileID: 2100000, guid: 2d56a944be02cdd4c8a77dc37984acfe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tierra_seca
+    second: {fileID: 2100000, guid: 38cd387d3c2adeb4ca50a607062e56e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vidrio_sucio
+    second: {fileID: 2100000, guid: 5aec3613c59466746a93a815a73906fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vinil_negro
+    second: {fileID: 2100000, guid: 68ec7c7f71a27c94e84242e488e89164, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
